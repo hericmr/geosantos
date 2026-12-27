@@ -1,11 +1,11 @@
 # GeoSantos
 Jogo educativo sobre a cidade de Santos (SP)
 
-## VISÃO GERAL
+## Sobre
 
 GeoSantos é um jogo casual educativo e acessível via navegador. Nele os jogadores precisam localizar bairros e locais importantes no território do município de Santos, SP. Em mapa interativo, o jogador clica no ponto que acredita ser o correto. A pontuação é baseada na distância em relação à localização real e no tempo de resposta. Funciona direto no navegador (em computadores) — sem necessidade de instalar nada. 
 
-**🎮 Acesse o jogo:** https://hericmr.github.io/geosantos/
+[Jogar](https://hericmr.github.io/geosantos/)
 
 ![Tela Inicial do GeoSantos](readme-assets/readme1.png)
 *Interface principal do jogo GeoSantos - Desafio Geográfico de Santos*
@@ -38,7 +38,9 @@ O modo "Lugares Famosos" desafia os jogadores a localizar pontos turísticos, mo
 *Localizando o Quilombo do Pai Felipe - Comunidade histórica de resistência cultural*
 
 
-## Locais presentes no jogo GeoSantos
+<details>
+<summary>Locais presentes no jogo</summary>
+
 
 | Local | Categoria |
 |-----------------------------|---------------------------------------------|
@@ -104,7 +106,9 @@ O modo "Lugares Famosos" desafia os jogadores a localizar pontos turísticos, mo
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+</details>
+
+## Tecnologias
 
 [![Deploy Status](https://img.shields.io/badge/status-online-brightgreen)](https://hericmr.github.io/geosantos/)
 [![React](https://img.shields.io/badge/React-18.2.0-blue)](https://reactjs.org/)
@@ -131,7 +135,7 @@ O modo "Lugares Famosos" desafia os jogadores a localizar pontos turísticos, mo
 
 ---
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 geosantos/
@@ -155,7 +159,7 @@ geosantos/
 
 ---
 
-## 🚀 Como Executar Localmente
+## Como Executar Localmente
 
 ### Pré-requisitos
 - Node.js 18+ 
@@ -174,7 +178,7 @@ npm install
 npm run dev
 ```
 
-# 🤝 Contribuindo
+# Contribuindo
 
 O jogo ainda está em uma versão inicial. Sugestões e contribuições são mais que bem-vindas! Encontrou um problema ou tem uma ideia para melhorar o jogo? Abra uma issue ou envie uma pull request. Esse é um jogo de código aberto e a sua ajuda é fundamental para tornar "GeoSantos" ainda melhor!
 
@@ -189,7 +193,7 @@ A lógica desse jogo também pode ser usada em jogos de outras naturezas como ap
 
 ---
 
-## 👨‍💻 Autor
+## ‍💻 Autor
 
 **Héric Moura**
 - GitHub: [@hericmr](https://github.com/hericmr)
@@ -197,4 +201,3 @@ A lógica desse jogo também pode ser usada em jogos de outras naturezas como ap
 
 
 **🎮 Espero que vcs se divirtam jogando como eu me diverti fazendo!** 🗺️
-
